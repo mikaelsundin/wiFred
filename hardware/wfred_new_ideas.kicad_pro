@@ -883,6 +883,10 @@
     [
       "00000000-0000-0000-0000-00005920dd4a",
       "User Interface"
+    ],
+    [
+      "24c6d478-db86-4b89-938a-d03971909fb9",
+      "Powersupply+Charger"
     ]
   ],
   "text_variables": {}
