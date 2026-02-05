@@ -1,0 +1,128 @@
+(footprint "dual_oled_connector"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -4.37 -5.23 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8fff43b9-86b2-4fae-b8a2-8daf1c9e5bcc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "dual_oled_connector"
+		(at -6.36 0.12 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9628daf0-0033-49ae-b6f6-b7495a6ce252")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd3c920e-7e2e-4352-9c01-c7e61a2ca3ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97df1e38-7231-4224-96da-c04241e0bd2b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_text user "${REFERENCE}"
+		(at -2.07 -6.88 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "da8f140e-9556-4e89-89fb-ce7cc233e757")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -7.62)
+		(size 1.4 1.4)
+		(drill 1)
+		(layers "*.Mask")
+		(uuid "c8a24aab-1cd4-4a77-b812-5160e4b30741")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -5.08)
+		(size 1.4 1.4)
+		(drill 1)
+		(layers "*.Mask")
+		(uuid "35474382-92f1-44e2-b1fb-884b4a762cff")
+	)
+	(pad "" np_thru_hole oval
+		(at 0 0)
+		(size 1.4 8.6)
+		(drill oval 1 8.2)
+		(layers "*.Mask")
+		(uuid "4ba5cfa6-98da-4a73-91cd-5f74d2c5d8df")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 5.08)
+		(size 1.4 1.4)
+		(drill 1)
+		(layers "*.Mask")
+		(uuid "624f7227-1af8-4405-b230-d09809c77888")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 7.62)
+		(size 1.4 1.4)
+		(drill 1)
+		(layers "*.Mask")
+		(uuid "cf0b114f-3553-45d2-8dd9-c24a4753abe0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/extraLibraries/3d/0.96 OLED Module - i2C.stp"
+		(offset
+			(xyz -12.2 0 -3)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 90)
+		)
+	)
+	(model "${KIPRJMOD}/extraLibraries/3d/0.96 OLED Module - SPI.stp"
+		(offset
+			(xyz -12 0 -3.2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 90)
+		)
+	)
+)

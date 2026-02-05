@@ -1,0 +1,160 @@
+(footprint "P160KNPD"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "RV201"
+		(at 0.076 9.7 0)
+		(layer "F.SilkS")
+		(uuid "074770cc-f52d-4891-ab22-a7a468efe983")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "10k lin P160KNPD-4FC20B10K"
+		(at 0.076 16.274 0)
+		(layer "F.Fab")
+		(uuid "f7561b98-158a-45ba-825e-8f92b141318a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "2e00d772-523b-4cc4-9ccc-6d8b10972b60")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "1fbf908c-d38d-415a-8d9c-911525952225")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Mouser" "858-P160KNP4FC20B10K"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0c8bdeda-ce49-4382-886b-230296c8cc3c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -7.5 4)
+		(end -7.5 11.75)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "532f9074-3415-4f40-838e-a1ea50ec72b6")
+	)
+	(fp_line
+		(start -7.5 11.75)
+		(end 7.5 11.75)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b0eab047-ddff-45c1-ac78-fadb3e35678f")
+	)
+	(fp_line
+		(start 7.5 11.75)
+		(end 7.5 4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6147f083-5593-4941-a0b9-bee390bc09ba")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 8.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "46ee46ec-871b-4eef-b253-d29489a8e768")
+	)
+	(pad "" np_thru_hole circle
+		(at -7.8 0)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "0739f7b7-89cb-4722-b941-def1577d1c38")
+	)
+	(pad "" thru_hole circle
+		(at 0 0)
+		(size 13 13)
+		(drill 7.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "27bdcbc5-ebf0-4941-9aa4-7bd8e5d47baa")
+	)
+	(pad "1" thru_hole circle
+		(at -5 11.7)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "21539282-dee6-4b64-abf8-33a93882c9b2")
+	)
+	(pad "2" thru_hole circle
+		(at 0 11.7)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1e617f98-c571-428e-8e80-2f6b62283447")
+	)
+	(pad "3" thru_hole circle
+		(at 5 11.7)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ce039888-adaf-4213-be01-c9a7ba3dafa7")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_EXTRA_3D}/myFootprints.3dshapes/P160KNPD.wrl"
+		(offset
+			(xyz 0 0 -11.17599983)
+		)
+		(scale
+			(xyz 0.3973 0.3973 0.3973)
+		)
+		(rotate
+			(xyz 270 0 180)
+		)
+	)
+)
